@@ -1,1 +1,1 @@
-Welcome to the E-Sports Mod wiki, an extensive modification of [Gang Garrison 2](http://www.ganggarrison.com) aimed at competitive play and server host features!
+Welcome to the E-Sports Mod wiki, an extensive modification of [Gang Garrison 2](http://www.ganggarrison.com), aimed at competitive play and server host features!
