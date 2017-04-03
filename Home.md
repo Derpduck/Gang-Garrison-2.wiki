@@ -1,1 +1,1 @@
-Welcome to the E-Sports Mod wiki, a modification of [Gang Garrison 2](http://www.ganggarrison.com) wiki!
+Welcome to the E-Sports Mod wiki, a modification of [Gang Garrison 2](http://www.ganggarrison.com)!
