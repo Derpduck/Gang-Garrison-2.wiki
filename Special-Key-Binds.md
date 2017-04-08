@@ -1,6 +1,3 @@
-Placeholder
-
-
 ds_map_add(global.spBinds,vk_backspace,8)  
 ds_map_add(global.spBinds,vk_tab,9)  
 ds_map_add(global.spBinds,vk_enter,13)  
