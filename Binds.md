@@ -12,7 +12,7 @@ List all binds with the "binds" command.
   
 ### Useful bindable commands:  
 Teleport self (host)  
-* execute with(Character){global.myself.object.x=mouse_x;global.myself.object.y=mouse_y}  
+* `execute with(Character){global.myself.object.x=mouse_x;global.myself.object.y=mouse_y}`  
   
 Teleport all players (host)  
-* execute with(Character){x=mouse_x;y=mouse_y}
+* `execute with(Character){x=mouse_x;y=mouse_y}`
