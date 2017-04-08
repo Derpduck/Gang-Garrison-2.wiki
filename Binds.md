@@ -1,6 +1,6 @@
 ## Binds  
 Binds allow you to assign a console command to a keyboard key, much like binds in the source engine.  
-**Syntax:** _bind <KEY> <COMMAND>_  
+**Syntax:** <bind KEY COMMAND>  
 Previously only typeable keys could be bound, however since v3 all non-character keyboard keys supported by Game Maker can be bound with a different syntax found here:  
 ### [link]  
   
