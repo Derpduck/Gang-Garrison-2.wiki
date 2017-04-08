@@ -9,7 +9,7 @@ Unbind commands with the "unbind" command.
   
 List all binds with the "binds" command.  
 **Syntax:** `binds`  
-To bring up the special key binds wiki page in-game, append `list` to the end of this command.  
+To bring up the special key binds wiki page in-game, append `list` to this command.  
   
 ### Useful bindable commands:  
 Teleport self (host)  
