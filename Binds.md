@@ -5,10 +5,10 @@ Previously only typeable keys could be bound, however since v3 all non-character
 ### [link]  
   
 Unbind commands with the "unbind" command.  
-**Syntax:** _unbind <KEY>_  
+**Syntax:** `unbind KEY`  
   
 List all binds with the "binds" command.  
-**Syntax:** _binds_  
+**Syntax:** `binds`  
   
 ### Useful bindable commands:  
 Teleport self (host)  
