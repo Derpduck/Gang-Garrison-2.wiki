@@ -1,7 +1,7 @@
-Markdown | Less | Pretty
---- | --- | ---
-*Still* | `renders` | **nicely**
-1 | 2 | 3
+Markdown | Less
+--- | ---
+*Still* | `renders`
+1 | 2
 
 ds_map_add(global.spBinds,vk_backspace,8)  
 ds_map_add(global.spBinds,vk_tab,9)  
