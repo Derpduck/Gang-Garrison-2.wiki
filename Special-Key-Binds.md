@@ -10,7 +10,7 @@ Bind and unbind these keys in the same way as normal keys with:
 `bind KEYCODE COMMAND`  
 `unbind KEYCODE`  
 
-### Example  
+### Example:  
 `bind $45 "say Hello!"`  
 Will bind `Insert` to `say Hello!`.  
   
