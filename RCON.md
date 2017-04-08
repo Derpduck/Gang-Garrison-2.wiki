@@ -1,3 +1,0 @@
-# Binds
-## Binds
-### Binds
