@@ -1,14 +1,14 @@
 ## Binds  
 Binds allow you to assign a console command to a keyboard key, much like binds in the source engine.  
-_Syntax: bind <KEY> <COMMAND>_  
+Syntax: _bind <KEY> <COMMAND>_  
 Previously only typeable keys could be bound, however since v3 all non-character keyboard keys supported by Game Maker can be bound with a different syntax found here:  
 ### [link]  
   
 Unbind commands with the "unbind" command.  
-_Syntax: unbind <KEY>_  
+Syntax: _unbind <KEY>_  
   
 List all binds with the "binds" command.  
-_Syntax: binds_  
+Syntax: _binds_  
   
 ### Useful bindable commands:  
 Teleport self (host)  
