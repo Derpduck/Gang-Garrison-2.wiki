@@ -12,7 +12,7 @@ This means referencing the table found on this page for each key.
 
 ### Example  
 `bind $45 "say Hello!"`  
-Will bind `Insert` to `say Hello!`  
+Will bind `Insert` to `say Hello!`.  
   
 This page can be opened in-game by entering `binds list` into console.  
 
