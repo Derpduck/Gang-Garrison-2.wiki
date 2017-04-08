@@ -9,6 +9,10 @@ Bind and unbind these keys in the same way as normal keys with:
 `bind KEYCODE COMMAND`  
 `unbind KEYCODE`  
 This means referencing the table found on this page for each key.  
+
+### Example  
+`bind $45 "say Hello!"`  
+Binds `Insert` to `say Hello!`  
   
 This page can be opened in-game by entering `binds list` into console.  
 
