@@ -10,7 +10,7 @@ Bind and unbind these keys in the same way as normal keys with:
 `unbind KEYCODE`  
 This means referencing the table found on this page for each key.  
   
-This page can be opened in-game by entering `binds list` in the console.  
+This page can be opened in-game by entering `binds list` into console.  
 
 ***
 
