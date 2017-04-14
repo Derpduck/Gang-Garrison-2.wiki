@@ -1,5 +1,5 @@
 ## Special Key Binds  
-### [Binds explained](https://github.com/Derpduck/Gang-Garrison-2/wiki/Binds)  
+### [Binds Explained](https://github.com/Derpduck/Gang-Garrison-2/wiki/Binds)  
   
 Binds can now be made for non-character keys, e.g. Shift, Space, Tab, etc.  
   
