@@ -37,3 +37,4 @@ Once a valid config is selected with the `!load` command, a vote is opened in wh
    
 `!y` Casts a vote for yes, load the config.  
 `!n` Casts a vote for no, do not load the config.  
+The host or RCON can cancel an open vote at any time with `!cancel` or `!c`.
