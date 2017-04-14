@@ -18,4 +18,4 @@ Definable settings:
 * Classlimits
 
 ### How to use Configs  
-By default, the mod comes with a selection of configs stored in the /Configs folder.
+By default, the mod comes with a selection of configs stored in the [/Configs](https://github.com/Derpduck/Gang-Garrison-2/tree/ES-Mod/Configs) folder.
