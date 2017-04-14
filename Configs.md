@@ -20,8 +20,8 @@ Definable settings:
 ### How to create Configs  
 By default, the mod comes with a selection of configs stored in the [/Configs/](https://github.com/Derpduck/Gang-Garrison-2/tree/ES-Mod/Configs) folder.  
   
-You can create new configs in-game by going to:  
+You can create new configs though the wizard in-game by going to:  
 `Main Menu > Mod Options > Configs tab > New Config`  
-Which will give prompts for creating a new config.  
+  
 This cannot be done while in a server to avoid freezing the game for long periods of time while making a config.  
 Configs can be manually created, simply by copying and editing an existing config. Just ensure the file name matches the name of the config, or you may not be able to load it.
