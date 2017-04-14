@@ -1,9 +1,9 @@
 # E-Sports Mod Wiki
 * [Home][home]
-  
+***
 * [Binds][binds]
 * [Special Key Binds][special]
-  
+***
 * [Configs][configs]
 
 [home]: https://github.com/Derpduck/Gang-Garrison-2/wiki
