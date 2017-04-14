@@ -1,4 +1,4 @@
-# E-Sports Mod Wiki
+# E-Sports Mod
 * [Home][home]
 ***
 * [Binds][binds]
