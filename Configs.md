@@ -28,4 +28,6 @@ Configs can be manually created, simply by copying and editing an existing confi
   
 ### How To Load Configs  
 * In-Game or on the Main Menu `Mod Options > Configs tab > Load Config`, then type the name of the config you wish to load.
-* You can also use the `load` console command.
+* `load` console command (host and RCON).
+* `!forceload` chat command (host and RCON).
+* `!load` chat command (any player).
