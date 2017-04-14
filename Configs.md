@@ -17,4 +17,4 @@ Definable settings:
 * Spawn Doors Enabled
 * Classlimits
 
-# lll
+### How to use configs
