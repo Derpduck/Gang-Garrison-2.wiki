@@ -27,7 +27,6 @@ This cannot be done while in a server to avoid freezing the game for long period
 Configs can be manually created, simply by copying and editing an existing config. Just ensure the file name matches the name of the config, or you may not be able to load it.  
   
 ### How To Load Configs  
-Configs can only be loaded from server-side config files, no using your own configs on other people's servers.  
 You can simply load a config through the menus either in-game or from the main menu by going to:  
 `Mod Options > Configs tab > Load Config`  
 Then type the name of the config you wish to load.  
