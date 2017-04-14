@@ -17,7 +17,7 @@ Definable settings:
 * Spawn Doors Enabled
 * Classlimits
   
-### How To Create Configs
+### How To Create Configs  
 By default, the mod comes with a selection of configs stored in the [/Configs/](https://github.com/Derpduck/Gang-Garrison-2/tree/ES-Mod/Configs) folder.  
   
 You can create new configs though the wizard in-game by going to:  
@@ -26,4 +26,8 @@ You can create new configs though the wizard in-game by going to:
 This cannot be done while in a server to avoid freezing the game for long periods of time while making a config.  
 Configs can be manually created, simply by copying and editing an existing config. Just ensure the file name matches the name of the config, or you may not be able to load it.  
   
-### How To Create Configs  
+### How To Load Configs  
+Configs can only be loaded from server-side config files, no using your own configs on other people's servers.  
+You can simply load a config through the menus either in-game or from the main menu by going to:  
+`Mod Options > Configs tab > Load Config`  
+Then type the name of the config you wish to load.
