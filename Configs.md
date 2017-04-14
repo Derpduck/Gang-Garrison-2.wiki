@@ -17,7 +17,7 @@ Definable settings:
 * Spawn Doors Enabled
 * Classlimits
 
-### How to use Configs  
+### How to create Configs  
 By default, the mod comes with a selection of configs stored in the [/Configs/](https://github.com/Derpduck/Gang-Garrison-2/tree/ES-Mod/Configs) folder.  
   
 You can create new configs in-game by going to:  
