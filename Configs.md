@@ -17,4 +17,5 @@ Definable settings:
 * Spawn Doors Enabled
 * Classlimits
 
-### How to use configs
+### How to use Configs  
+By default, the mod comes with a selection of configs stored in the /Configs folder.
