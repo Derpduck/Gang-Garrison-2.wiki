@@ -16,12 +16,14 @@ Definable settings:
 * Med Cabinets Enabled
 * Spawn Doors Enabled
 * Classlimits
-
-### How to create Configs  
+  
+### How To Create Configs  
 By default, the mod comes with a selection of configs stored in the [/Configs/](https://github.com/Derpduck/Gang-Garrison-2/tree/ES-Mod/Configs) folder.  
   
 You can create new configs though the wizard in-game by going to:  
 `Main Menu > Mod Options > Configs tab > New Config`  
   
 This cannot be done while in a server to avoid freezing the game for long periods of time while making a config.  
-Configs can be manually created, simply by copying and editing an existing config. Just ensure the file name matches the name of the config, or you may not be able to load it.
+Configs can be manually created, simply by copying and editing an existing config. Just ensure the file name matches the name of the config, or you may not be able to load it.  
+  
+### How To Create Configs  
