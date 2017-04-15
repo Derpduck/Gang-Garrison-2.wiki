@@ -1,8 +1,8 @@
 # E-Sports Mod Wiki
 * [Home][home]
 * [RCON][rcon]
-* 1. [Binds][binds]
-* 2. [Special Key Binds][special]
+* 1.[Binds][binds]
+* 2.[Special Key Binds][special]
 * [Configs][configs]
 * [Chat Commands][chatcommands]
 
