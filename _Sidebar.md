@@ -1,8 +1,8 @@
 # E-Sports Mod Wiki
 * [Home][home]
 ***
-1. 1. [Binds][binds]
-1. 2. [Special Key Binds][special]
+* 1. [Binds][binds]
+* 2. [Special Key Binds][special]
 ***
 * [Configs][configs]
 ***
