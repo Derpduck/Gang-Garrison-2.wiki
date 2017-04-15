@@ -1,2 +1,2 @@
 ## RCON
-RCON, or Remote Console, allows authenticated players to send console commands to be executed on the server, allowing server hosts to have effective admins on their server and control over server functions when the host is unavailable. Only certain commands can be used by RCONs.
+RCON, or Remote Console, allows authenticated players to send certain console commands to be executed on the server, allowing server hosts to have effective admins on their server and control over server functions when the host is unavailable.
