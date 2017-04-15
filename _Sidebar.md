@@ -1,10 +1,10 @@
 # E-Sports Mod Wiki
 * [Home][home]
 * [RCON][rcon]
-* 1. [Binds][binds]
-* 2. [Special Key Binds][special]
 * [Configs][configs]
 * [Chat Commands][chatcommands]
+* 1. [Binds][binds]
+* 2. [Special Key Binds][special]
 
 [home]: https://github.com/Derpduck/Gang-Garrison-2/wiki
 [binds]: https://github.com/Derpduck/Gang-Garrison-2/wiki/Binds
