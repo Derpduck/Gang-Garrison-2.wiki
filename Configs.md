@@ -33,10 +33,10 @@ Configs can be manually created, simply by copying and editing an existing confi
 * `!load` chat command. This will create a vote in which any player on the server can decide if that config is loaded or not.
 
 **Config Voting**  
-Once a valid config is selected with the `!load` command, a vote is opened in which any player on the server can cast a vote for the config to be loaded or not. A majority is required for the vote to pass. The vote will last for 30 seconds by default, however the host can change this from the _Host Options Menu_.  
+Once a valid config is selected with the `!load` command, a vote is opened in which any player on the server can cast a vote for the config to be loaded or not. A majority is required for the vote to pass. The vote will last for 30 seconds by default, however the host can change this from the _Host Options_ Menu.  
    
 `!y` Casts a vote for yes, load the config.  
 `!n` Casts a vote for no, do not load the config.  
 `!cancel` / `!c` Allows the host or RCON to cancel an open vote at any time.  
   
-Config voting can be disabled entirely by the host from the _Host Options Menu_.
+Config voting can be disabled entirely by the host from the _Host Options_ Menu.
