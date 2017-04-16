@@ -20,4 +20,5 @@ A player that knows this password can "login" to RCON by entering in console:
   
 **Adding/Removing RCON Manually**  
 `rcon add PLAYER`  
-`rcon remove PLAYER`
+`rcon remove PLAYER`  
+### RCON Commands
