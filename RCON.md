@@ -7,4 +7,5 @@ There are two main ways to use RCON:
 * Server host manually adds a player as an RCON  
   
 RCON can be disabled in  `Mod Options > Host Tab`.  
+  
 **Password**
