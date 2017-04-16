@@ -3,5 +3,5 @@ RCON, or Remote Console, allows authenticated players to send certain console co
   
 ### How to use RCON
 There are two main ways to use RCON:  
-* Players use a known password to login to RCON
+* Players use a known password to login as a RCON
 * Server host manually adds a player as an RCON
