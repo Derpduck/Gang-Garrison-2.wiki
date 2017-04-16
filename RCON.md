@@ -6,6 +6,7 @@ There are two main ways to use RCON:
 * Players use a known password to login as a RCON
 * Server host manually adds a player as an RCON  
   
-RCON can be disabled in  `Mod Options > Host Tab`.  
+RCON can be disabled in `Mod Options > Host Tab > RCON Enabled`.  
   
-**Password**
+**Password**  
+First, a password must be set by the host. This can be done in `Mod Options > Host Tab > RCON Password`
