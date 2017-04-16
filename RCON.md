@@ -7,6 +7,7 @@ There are two main ways to use RCON:
 * Server host manually adds a player as an RCON  
   
 RCON can be enabled/disabled in `Mod Options > Host Tab > RCON Enabled`. It can also be enabled/disabled by entering `rcon toggle` in console.  
+All commands sent by RCON will be printed to the host's console, along with the name of the player that sent it.
   
 **Password**  
 First, a password must be set by the host. This can be done in:  
@@ -22,3 +23,17 @@ A player that knows this password can "login" to RCON by entering in console:
 `rcon add PLAYER`  
 `rcon remove PLAYER`  
 ### RCON Commands
+kick
+tban
+kill
+message
+password
+end
+map
+classlimit
+lock
+time
+forcestart
+team
+scramble
+mute
