@@ -12,4 +12,5 @@ RCON can be disabled in `Mod Options > Host Tab > RCON Enabled`.
 First, a password must be set by the host. This can be done in:  
 `Mod Options > Host Tab > RCON Password`  
 Or by entering into console:  
-`rcon password PASSWORD` This does not save the password permanently.
+`rcon password PASSWORD`  
+This does not save the password permanently.
