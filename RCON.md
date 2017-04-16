@@ -16,4 +16,8 @@ Or by entering into console:
 Using the console command does not save the password permanently.  
   
 A player that knows this password can "login" to RCON by entering in console:  
-`rcon login PASSWORD`
+`rcon login PASSWORD`  
+  
+**Adding/Removing RCON Manually**  
+`rcon add PLAYER`
+`rcon remove PLAYER`
