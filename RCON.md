@@ -13,4 +13,7 @@ First, a password must be set by the host. This can be done in:
 `Mod Options > Host Tab > RCON Password`  
 Or by entering into console:  
 `rcon password PASSWORD`  
-This does not save the password permanently.
+Using the console command does not save the password permanently.  
+  
+A player that knows this password can "login" to RCON by entering in console:  
+`rcon login PASSWORD`
