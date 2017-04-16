@@ -5,5 +5,6 @@ RCON, or Remote Console, allows authenticated players to send certain console co
 There are two main ways to use RCON:  
 * Players use a known password to login as a RCON
 * Server host manually adds a player as an RCON  
+  
 RCON can be disabled in  `Mod Options > Host Tab`.  
 **Password**
