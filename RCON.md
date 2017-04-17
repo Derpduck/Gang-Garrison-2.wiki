@@ -23,17 +23,21 @@ A player that knows this password can "login" to RCON by entering in console:
 `rcon add PLAYER`  
 `rcon remove PLAYER`  
 ### RCON Commands
-kick
-tban
-kill
-message
-password
-end
-map
 classlimit
-lock
-time
+end
 forcestart
-team
-scramble
+hurt
+kick
+kill
+lock
+map
+message
 mute
+password
+reset
+scramble
+slots
+tban
+team
+time
+unmute
