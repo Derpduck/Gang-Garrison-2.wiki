@@ -3,8 +3,8 @@
 * [RCON][rcon]
 * [Configs][configs]
 * [Chat Commands][chatcommands]
-* 1. [Binds][binds]
-* 2. [Special Key Binds][special]
+* [Binds][binds]
+* [Special Key Binds][special]
 
 [home]: https://github.com/Derpduck/Gang-Garrison-2/wiki
 [binds]: https://github.com/Derpduck/Gang-Garrison-2/wiki/Binds
